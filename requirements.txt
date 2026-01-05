@@ -1,0 +1,28 @@
+# Core MCP
+mcp>=1.0.0
+anyio>=4.6.0
+httpx>=0.27.0
+sse-starlette>=2.0.0
+starlette>=0.39.0
+
+# LangChain – STRICTLY 0.3.x
+langchain==0.3.27
+langchain-core>=0.3.72,<0.4.0
+langchain-community==0.3.31
+langchain-text-splitters==0.3.11
+langchain-huggingface==0.1.2
+langchain-groq==0.2.0
+langgraph==0.2.35
+
+# Vector + Embeddings
+faiss-cpu==1.9.0.post1
+sentence-transformers==3.3.1
+
+# LLM Provider
+groq>=0.37.1
+
+# Utilities
+pydantic>=2.10.0,<3.0.0
+python-dotenv==1.0.0
+typing-extensions>=4.11.0
+requests>=2.31.0
