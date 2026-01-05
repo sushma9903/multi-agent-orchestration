@@ -1,5 +1,3 @@
----
-
 # 🧠 Multi-Agent AI System
 
 *MCP Tooling + RAG + Manager–Worker Orchestration*
@@ -324,3 +322,4 @@ This project showcases:
 Each component is independently testable and cleanly integrated, reflecting **real-world AI system engineering practices** rather than prompt-only experimentation.
 
 ---
+
